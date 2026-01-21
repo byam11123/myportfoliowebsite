@@ -10,7 +10,7 @@ export default function AboutPage() {
     return (
         <div className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Bio Section */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24 items-center">
                 <div>
                     <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-8">
                         About <span className="text-orange-600">Me.</span>
@@ -35,11 +35,17 @@ export default function AboutPage() {
                 </div>
 
                 <div className="relative">
-                    <div className="aspect-square rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-800 relative">
-                        <div className="absolute inset-0 bg-gradient-to-tr from-orange-100 to-blue-50 dark:from-orange-900/20 dark:to-blue-900/20"></div>
-                        <div className="absolute inset-0 flex items-center justify-center text-gray-400 dark:text-gray-600 text-xl font-medium">
-                            [Profile Image Placeholder]
-                        </div>
+                    <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100 dark:bg-gray-800 relative group border border-gray-200 dark:border-gray-800">
+                        <Image
+                            src="/profile.png"
+                            alt="Byamkesh Kaiwartya"
+                            fill
+                            className="object-cover grayscale group-hover:grayscale-0 transition-all duration-500 ease-in-out scale-100 group-hover:scale-105"
+                            priority
+                            unoptimized
+                        />
+                        {/* Overlay gradient for better text readability if needed, or just aesthetic */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-40 transition-opacity duration-500"></div>
                     </div>
                     {/* Decorative elements */}
                     <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-orange-100 dark:bg-orange-900/30 rounded-full blur-3xl -z-10"></div>
